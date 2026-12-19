@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Your palette -->
+    <color name="plum">#633C48</color>
+    <color name="cream">#F2D8B8</color>
+    <color name="rose">#C99482</color>
+    <color name="olive">#676449</color>
+
+    <!-- Shades made from the palette -->
+    <color name="plum_dark">#4A2B35</color>
+    <color name="cream_light">#FBF3E6</color>
+    <color name="ink">#2E1F25</color>
+    <color name="text_secondary">#6F5C63</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Book status labels -->
+    <color name="status_available">#676449</color>
+    <color name="status_issued">#A33B4A</color>
+
+    <!-- Book drawing on the welcome screen -->
+    <color name="book_cover">#C99482</color>
+    <color name="page_paper">#FFF8EC</color>
+    <color name="page_line">#E3CDAE</color>
+
+    <!-- Soft shadow under the floating book -->
+    <color name="shadow_soft">#40000000</color>
+</resources>

@@ -1,0 +1,166 @@
+<resources>
+    <string name="app_name">BookNest</string>
+    <string name="splash_quote">Every book is a door. Open one today.</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Tabs and titles -->
+    <string name="tab_books">Books</string>
+    <string name="tab_categories">Categories</string>
+    <string name="tab_library_info">Library Info</string>
+    <string name="title_book_details">Book details</string>
+
+    <!-- Status -->
+    <string name="status_available">Available</string>
+    <string name="status_issued">Issued</string>
+
+    <!-- Book detail labels -->
+    <string name="label_author">Author</string>
+    <string name="label_edition">Edition</string>
+    <string name="label_isbn">ISBN</string>
+    <string name="label_shelf">Shelf</string>
+    <string name="label_status">Status</string>
+    <string name="btn_reserve">Reserve</string>
+    <string name="btn_search_online">Search Online</string>
+    <string name="btn_share">Share</string>
+
+    <!-- Library info -->
+    <string name="library_timings_title">Timings</string>
+    <string name="library_timings">Monday to Friday: 8:00 am to 4:00 pm</string>
+    <string name="library_rules_title">Rules</string>
+    <string name="library_rules">Maximum 2 books per student\nIssue period: 14 days\nFine: Rs. 10 per day after the due date</string>
+    <string name="library_librarian_title">Librarian</string>
+    <string name="library_librarian">Mr. Ahmed Raza</string>
+    <string name="btn_call_librarian">Call Librarian</string>
+    <string name="btn_library_website">Library Website</string>
+    <string name="library_phone">tel:0510000000</string>
+    <string name="library_website_url">https://example.com/library</string>
+
+    <!-- Options menu -->
+    <string name="menu_library_rules">Library Rules</string>
+    <string name="menu_about">About</string>
+    <string name="menu_exit">Exit</string>
+
+    <!-- Dialogs, toasts, notification -->
+    <string name="dialog_reserve_title">Reserve this book?</string>
+    <string name="dialog_reserve_message">Do you want to reserve %1$s?</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+    <string name="dialog_close">Close</string>
+    <string name="dialog_rules_title">Library Rules</string>
+    <string name="dialog_about_title">About BookNest</string>
+    <string name="dialog_about_message">BookNest version 1.0\nDeveloped by: Noor-e-Eman</string>
+    <string name="dialog_exit_title">Exit app?</string>
+    <string name="dialog_exit_message">Do you want to close BookNest?</string>
+    <string name="toast_issued">This book is issued and cannot be reserved.</string>
+    <string name="notification_channel_name">Book reservations</string>
+    <string name="notification_title">BookNest</string>
+    <string name="notification_reserved">%1$s reserved. Collect it within 2 days.</string>
+    <string name="share_text">%1$s by %2$s – available at the college library</string>
+    <string name="search_url">https://www.google.com/search?tbm=bks&amp;q=</string>
+
+    <!-- Category names. Must match the book_categories values exactly -->
+    <string-array name="category_names">
+        <item>Computer Science</item>
+        <item>Literature</item>
+        <item>Islamic Studies</item>
+        <item>General Knowledge</item>
+    </string-array>
+
+    <!-- Book data: item N in every array below belongs to book N -->
+    <string-array name="book_titles">
+        <item>Head First Java</item>
+        <item>Clean Code</item>
+        <item>Introduction to Algorithms</item>
+        <item>Pride and Prejudice</item>
+        <item>Things Fall Apart</item>
+        <item>The Old Man and the Sea</item>
+        <item>The Sealed Nectar</item>
+        <item>Stories of the Prophets</item>
+        <item>A Brief History of Time</item>
+        <item>Sapiens</item>
+    </string-array>
+    <string-array name="book_authors">
+        <item>Kathy Sierra and Bert Bates</item>
+        <item>Robert C. Martin</item>
+        <item>Thomas H. Cormen et al.</item>
+        <item>Jane Austen</item>
+        <item>Chinua Achebe</item>
+        <item>Ernest Hemingway</item>
+        <item>Safiur Rahman Mubarakpuri</item>
+        <item>Ibn Kathir</item>
+        <item>Stephen Hawking</item>
+        <item>Yuval Noah Harari</item>
+    </string-array>
+    <string-array name="book_categories">
+        <item>Computer Science</item>
+        <item>Computer Science</item>
+        <item>Computer Science</item>
+        <item>Literature</item>
+        <item>Literature</item>
+        <item>Literature</item>
+        <item>Islamic Studies</item>
+        <item>Islamic Studies</item>
+        <item>General Knowledge</item>
+        <item>General Knowledge</item>
+    </string-array>
+    <string-array name="book_editions">
+        <item>2nd Edition, 2005</item>
+        <item>1st Edition, 2008</item>
+        <item>3rd Edition, 2009</item>
+        <item>Classic Edition, 1813</item>
+        <item>Anniversary Edition, 1958</item>
+        <item>Classic Edition, 1952</item>
+        <item>Revised Edition, 1996</item>
+        <item>English Edition, 2003</item>
+        <item>Updated Edition, 1988</item>
+        <item>First English Edition, 2014</item>
+    </string-array>
+    <string-array name="book_isbns">
+        <item>978-1-00000-001-1</item>
+        <item>978-1-00000-002-2</item>
+        <item>978-1-00000-003-3</item>
+        <item>978-1-00000-004-4</item>
+        <item>978-1-00000-005-5</item>
+        <item>978-1-00000-006-6</item>
+        <item>978-1-00000-007-7</item>
+        <item>978-1-00000-008-8</item>
+        <item>978-1-00000-009-9</item>
+        <item>978-1-00000-010-0</item>
+    </string-array>
+    <string-array name="book_shelves">
+        <item>CS-01</item>
+        <item>CS-02</item>
+        <item>CS-03</item>
+        <item>LIT-01</item>
+        <item>LIT-02</item>
+        <item>LIT-03</item>
+        <item>ISL-01</item>
+        <item>ISL-02</item>
+        <item>GK-01</item>
+        <item>GK-02</item>
+    </string-array>
+    <string-array name="book_status">
+        <item>Available</item>
+        <item>Issued</item>
+        <item>Available</item>
+        <item>Available</item>
+        <item>Issued</item>
+        <item>Available</item>
+        <item>Available</item>
+        <item>Issued</item>
+        <item>Available</item>
+        <item>Available</item>
+    </string-array>
+    <string-array name="book_summaries">
+        <item>A friendly, picture-rich introduction to programming in Java.</item>
+        <item>Practical advice on writing readable and maintainable code.</item>
+        <item>A detailed reference on algorithms and how to analyse them.</item>
+        <item>A classic story of manners, family and love in rural England.</item>
+        <item>A story of a proud village and the arrival of colonial change.</item>
+        <item>A short tale of an old fisherman\'s struggle with a great fish.</item>
+        <item>A detailed biography of the Prophet Muhammad, peace be upon him.</item>
+        <item>Accounts of the prophets and the lessons they teach.</item>
+        <item>An accessible tour of black holes, time and the universe.</item>
+        <item>A sweeping history of how humans came to shape the world.</item>
+    </string-array>
+</resources>

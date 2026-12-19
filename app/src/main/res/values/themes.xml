@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.BookNest" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/plum</item>
+        <item name="colorPrimaryDark">@color/plum_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/rose</item>
+        <item name="android:windowBackground">@color/cream_light</item>
+    </style>
+
+    <!-- Used only by the welcome screen (no action bar) -->
+    <style name="Theme.BookNest.Splash" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/plum</item>
+        <item name="android:statusBarColor">@color/plum</item>
+    </style>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/plum"
+    android:clipChildren="false"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <com.example.booknest.views.BookFlipView
+        android:id="@+id/bookFlipView"
+        android:layout_width="200dp"
+        android:layout_height="174dp" />
+
+    <TextView
+        android:id="@+id/tvQuote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        android:text="@string/splash_quote"
+        android:textColor="@color/cream"
+        android:textSize="18sp"
+        android:textStyle="italic" />
+</LinearLayout>
