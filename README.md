@@ -4,9 +4,9 @@
 
 A college library book explorer for Android, written in Java.
 
-**Student:** YOUR NAME  
-**Roll No:** YOUR ROLL NO  
-**Section:** YOUR SECTION  
+**Student:** Noor-e-Eman  
+**Roll No:** 113-BSCS/24-361 
+**Section:** BS CS 5TH SEMESTER  
 **Course:** Mobile Application Development (CDE-315)  
 **Chosen project:** P5 – BookNest
 
