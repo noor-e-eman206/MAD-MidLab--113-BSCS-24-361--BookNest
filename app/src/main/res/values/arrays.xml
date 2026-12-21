@@ -13,6 +13,16 @@
         <item>@drawable/cover_8</item>
         <item>@drawable/cover_9</item>
         <item>@drawable/cover_10</item>
+        <item>@drawable/cover_11</item>
+        <item>@drawable/cover_12</item>
+        <item>@drawable/cover_13</item>
+        <item>@drawable/cover_14</item>
+        <item>@drawable/cover_15</item>
+        <item>@drawable/cover_16</item>
+        <item>@drawable/cover_17</item>
+        <item>@drawable/cover_18</item>
+        <item>@drawable/cover_19</item>
+        <item>@drawable/cover_20</item>
     </array>
 
 </resources>

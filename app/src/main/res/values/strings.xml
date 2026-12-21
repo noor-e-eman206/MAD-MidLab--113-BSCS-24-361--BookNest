@@ -23,6 +23,11 @@
     <string name="cat_literature">Literature</string>
     <string name="cat_islamic_studies">Islamic Studies</string>
     <string name="cat_general_knowledge">General Knowledge</string>
+    <string name="cat_novels">Novels</string>
+    <string name="cat_fiction">Fiction</string>
+    <string name="cat_mystery">Mystery</string>
+    <string name="cat_horror">Horror</string>
+    <string name="cat_comics">Comics</string>
     <plurals name="category_book_count">
         <item quantity="one">%1$d book</item>
         <item quantity="other">%1$d books</item>
@@ -62,7 +67,7 @@
     <string name="info_timings_heading">Library timings</string>
     <string name="info_timings">Monday to Friday: 8:30 AM to 4:30 PM\nSaturday: 9:00 AM to 1:00 PM\nSunday: Closed</string>
     <string name="info_rules_heading">Library rules</string>
-    <string name="library_rules">1. Maximum 2 books per student at a time.\n2. A book can be kept for 14 days.\n3. Fine: Rs. 500 per day after the due date.\n4. A reserved book must be collected within 2 days.\n5. Please keep silence inside the library.</string>
+    <string name="library_rules">1. Maximum 2 books per student at a time.\n2. A book can be kept for 14 days.\n3. Fine: Rs. 10 per day after the due date.\n4. A reserved book must be collected within 2 days.\n5. Please keep silence inside the library.</string>
     <string name="info_librarian_heading">Librarian</string>
     <string name="librarian_name">Ms. Ayesha Khan</string>
     <string name="librarian_phone">Phone: %1$s</string>
@@ -87,6 +92,11 @@
         <item>@string/cat_literature</item>
         <item>@string/cat_islamic_studies</item>
         <item>@string/cat_general_knowledge</item>
+        <item>@string/cat_novels</item>
+        <item>@string/cat_fiction</item>
+        <item>@string/cat_mystery</item>
+        <item>@string/cat_horror</item>
+        <item>@string/cat_comics</item>
     </string-array>
 
     <string-array name="book_titles">
@@ -100,6 +110,16 @@
         <item>Stories of the Prophets</item>
         <item>A Brief History of Time</item>
         <item>Sapiens</item>
+        <item>The Alchemist</item>
+        <item>To Kill a Mockingbird</item>
+        <item>1984</item>
+        <item>The Hobbit</item>
+        <item>The Murder of Roger Ackroyd</item>
+        <item>The Hound of the Baskervilles</item>
+        <item>Dracula</item>
+        <item>Frankenstein</item>
+        <item>Watchmen</item>
+        <item>Persepolis</item>
     </string-array>
 
     <string-array name="book_authors">
@@ -113,6 +133,16 @@
         <item>Ibn Kathir</item>
         <item>Stephen Hawking</item>
         <item>Yuval Noah Harari</item>
+        <item>Paulo Coelho</item>
+        <item>Harper Lee</item>
+        <item>George Orwell</item>
+        <item>J. R. R. Tolkien</item>
+        <item>Agatha Christie</item>
+        <item>Arthur Conan Doyle</item>
+        <item>Bram Stoker</item>
+        <item>Mary Shelley</item>
+        <item>Alan Moore and Dave Gibbons</item>
+        <item>Marjane Satrapi</item>
     </string-array>
 
     <string-array name="book_categories">
@@ -126,6 +156,16 @@
         <item>@string/cat_islamic_studies</item>
         <item>@string/cat_general_knowledge</item>
         <item>@string/cat_general_knowledge</item>
+        <item>@string/cat_novels</item>
+        <item>@string/cat_novels</item>
+        <item>@string/cat_fiction</item>
+        <item>@string/cat_fiction</item>
+        <item>@string/cat_mystery</item>
+        <item>@string/cat_mystery</item>
+        <item>@string/cat_horror</item>
+        <item>@string/cat_horror</item>
+        <item>@string/cat_comics</item>
+        <item>@string/cat_comics</item>
     </string-array>
 
     <string-array name="book_editions">
@@ -139,6 +179,16 @@
         <item>Darussalam Edition, 2003</item>
         <item>10th Anniversary Edition, 1998</item>
         <item>1st Edition, 2015</item>
+        <item>25th Anniversary Edition, 2014</item>
+        <item>Harper Perennial Edition, 2002</item>
+        <item>Signet Classics Edition, 1961</item>
+        <item>Houghton Mifflin Edition, 2012</item>
+        <item>William Morrow Edition, 2011</item>
+        <item>Dover Thrift Edition, 1994</item>
+        <item>Penguin Classics, 2003</item>
+        <item>Penguin Classics, 2003</item>
+        <item>DC Comics Edition, 2019</item>
+        <item>Pantheon Edition, 2004</item>
     </string-array>
 
     <string-array name="book_isbns">
@@ -152,6 +202,16 @@
         <item>978-9960850719</item>
         <item>978-0553380163</item>
         <item>978-0062316097</item>
+        <item>978-0062315007</item>
+        <item>978-0061120084</item>
+        <item>978-0451524935</item>
+        <item>978-0547928227</item>
+        <item>978-0062073563</item>
+        <item>978-0486282145</item>
+        <item>978-0141439846</item>
+        <item>978-0141439471</item>
+        <item>978-1401245252</item>
+        <item>978-0375714832</item>
     </string-array>
 
     <string-array name="book_shelves">
@@ -165,6 +225,16 @@
         <item>ISL-2</item>
         <item>GK-1</item>
         <item>GK-2</item>
+        <item>NOV-1</item>
+        <item>NOV-2</item>
+        <item>FIC-1</item>
+        <item>FIC-2</item>
+        <item>MYS-1</item>
+        <item>MYS-2</item>
+        <item>HOR-1</item>
+        <item>HOR-2</item>
+        <item>COM-1</item>
+        <item>COM-2</item>
     </string-array>
 
     <string-array name="book_status">
@@ -178,6 +248,16 @@
         <item>@string/status_issued</item>
         <item>@string/status_available</item>
         <item>@string/status_issued</item>
+        <item>@string/status_available</item>
+        <item>@string/status_issued</item>
+        <item>@string/status_available</item>
+        <item>@string/status_available</item>
+        <item>@string/status_issued</item>
+        <item>@string/status_available</item>
+        <item>@string/status_available</item>
+        <item>@string/status_available</item>
+        <item>@string/status_issued</item>
+        <item>@string/status_available</item>
     </string-array>
 
     <string-array name="book_summaries">
@@ -191,6 +271,16 @@
         <item>The lives of the prophets from Adam to Isa (peace be upon them), told with lessons from each story.</item>
         <item>A clear explanation of black holes, the Big Bang and the nature of time for readers without a physics background.</item>
         <item>A short history of humankind, from early hunter-gatherers to the modern age of science and technology.</item>
+        <item>A young shepherd travels from Spain to Egypt in search of treasure and learns to follow his dreams.</item>
+        <item>Seen through the eyes of a young girl, a small town in the American South faces prejudice when her father defends an innocent man.</item>
+        <item>In a land ruled by constant watching, one man dares to think for himself and question the Party.</item>
+        <item>A quiet hobbit is pulled into a quest with a group of dwarves to win back a treasure guarded by a dragon.</item>
+        <item>A wealthy man is found dead in his village home, and detective Hercule Poirot must find out who in the household is lying.</item>
+        <item>Sherlock Holmes and Dr. Watson investigate a family curse and a giant hound said to haunt the moors.</item>
+        <item>Told through letters and diary entries, a group of friends try to stop an ancient count who has come to England.</item>
+        <item>A young scientist brings a creature to life and is haunted by what he has made.</item>
+        <item>A graphic novel about retired masked heroes who are drawn back together when one of them is murdered.</item>
+        <item>A graphic memoir of growing up in Iran during the Islamic Revolution, told by the girl who lived it.</item>
     </string-array>
 
 </resources>
