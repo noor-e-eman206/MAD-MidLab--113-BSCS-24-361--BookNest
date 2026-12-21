@@ -1,72 +1,94 @@
 <resources>
+
+    <!-- App -->
     <string name="app_name">BookNest</string>
     <string name="splash_quote">Every book is a door. Open one today.</string>
-    <string name="hello_blank_fragment">Hello blank fragment</string>
 
-    <!-- Tabs and titles -->
+    <!-- Bottom navigation tabs -->
     <string name="tab_books">Books</string>
     <string name="tab_categories">Categories</string>
     <string name="tab_library_info">Library Info</string>
-    <string name="title_book_details">Book details</string>
 
-    <!-- Status -->
+    <!-- Common words -->
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Status labels -->
     <string name="status_available">Available</string>
     <string name="status_issued">Issued</string>
 
-    <!-- Book detail labels -->
-    <string name="label_author">Author</string>
-    <string name="label_edition">Edition</string>
-    <string name="label_isbn">ISBN</string>
-    <string name="label_shelf">Shelf</string>
-    <string name="label_status">Status</string>
+    <!-- Category names (also used inside the book_categories array) -->
+    <string name="cat_computer_science">Computer Science</string>
+    <string name="cat_literature">Literature</string>
+    <string name="cat_islamic_studies">Islamic Studies</string>
+    <string name="cat_general_knowledge">General Knowledge</string>
+    <plurals name="category_book_count">
+        <item quantity="one">%1$d book</item>
+        <item quantity="other">%1$d books</item>
+    </plurals>
+
+    <!-- Book detail screen -->
+    <string name="title_book_details">Book Details</string>
+    <string name="cd_book_cover">Book cover</string>
+    <string name="detail_edition">Edition / Year: %1$s</string>
+    <string name="detail_isbn">ISBN: %1$s</string>
+    <string name="detail_shelf">Shelf: %1$s</string>
+    <string name="detail_summary_heading">Summary</string>
     <string name="btn_reserve">Reserve</string>
+    <string name="btn_reserved">Reserved</string>
     <string name="btn_search_online">Search Online</string>
     <string name="btn_share">Share</string>
 
-    <!-- Library info -->
-    <string name="library_timings_title">Timings</string>
-    <string name="library_timings">Monday to Friday: 8:00 am to 4:00 pm</string>
-    <string name="library_rules_title">Rules</string>
-    <string name="library_rules">Maximum 2 books per student\nIssue period: 14 days\nFine: Rs. 10 per day after the due date</string>
-    <string name="library_librarian_title">Librarian</string>
-    <string name="library_librarian">Mr. Ahmed Raza</string>
+    <!-- Reserve dialog, toasts and notification -->
+    <string name="dialog_reserve_title">Reserve book</string>
+    <string name="dialog_reserve_message">Do you want to reserve \"%1$s\"?</string>
+    <string name="toast_cannot_reserve">This book is currently issued and cannot be reserved.</string>
+    <string name="toast_notification_denied">Book reserved, but notifications are turned off so no reminder was shown.</string>
+    <string name="toast_book_missing">Could not load this book. Please try again.</string>
+    <string name="toast_category_missing">Could not load this category. Please try again.</string>
+    <string name="toast_no_app">No app was found to handle this action.</string>
+    <string name="notification_channel_name">Reservations</string>
+    <string name="notification_channel_description">Reminders about books you reserved</string>
+    <string name="notification_title">Book reserved</string>
+    <string name="notification_reserved">%1$s reserved. Collect it within 2 days.</string>
+
+    <!-- Implicit intents -->
+    <string name="search_url">https://www.google.com/search?tbm=bks&amp;q=</string>
+    <string name="share_text">%1$s by %2$s – available at the college library</string>
+    <string name="share_chooser_title">Share book via</string>
+
+    <!-- Library info (sample data: change to your own college details) -->
+    <string name="info_timings_heading">Library timings</string>
+    <string name="info_timings">Monday to Friday: 8:30 AM to 4:30 PM\nSaturday: 9:00 AM to 1:00 PM\nSunday: Closed</string>
+    <string name="info_rules_heading">Library rules</string>
+    <string name="library_rules">1. Maximum 2 books per student at a time.\n2. A book can be kept for 14 days.\n3. Fine: Rs. 10 per day after the due date.\n4. A reserved book must be collected within 2 days.\n5. Please keep silence inside the library.</string>
+    <string name="info_librarian_heading">Librarian</string>
+    <string name="librarian_name">Ms. Ayesha Khan</string>
+    <string name="librarian_phone">Phone: %1$s</string>
+    <string name="library_phone">0510000000</string>
+    <string name="library_website_url">https://example.com/library</string>
     <string name="btn_call_librarian">Call Librarian</string>
     <string name="btn_library_website">Library Website</string>
-    <string name="library_phone">tel:0510000000</string>
-    <string name="library_website_url">https://example.com/library</string>
 
-    <!-- Options menu -->
+    <!-- Options menu and its dialogs -->
     <string name="menu_library_rules">Library Rules</string>
     <string name="menu_about">About</string>
     <string name="menu_exit">Exit</string>
-
-    <!-- Dialogs, toasts, notification -->
-    <string name="dialog_reserve_title">Reserve this book?</string>
-    <string name="dialog_reserve_message">Do you want to reserve %1$s?</string>
-    <string name="dialog_yes">Yes</string>
-    <string name="dialog_no">No</string>
-    <string name="dialog_close">Close</string>
-    <string name="dialog_rules_title">Library Rules</string>
+    <string name="dialog_rules_title">Library rules</string>
     <string name="dialog_about_title">About BookNest</string>
-    <string name="dialog_about_message">BookNest version 1.0\nDeveloped by: Noor-e-Eman</string>
-    <string name="dialog_exit_title">Exit app?</string>
-    <string name="dialog_exit_message">Do you want to close BookNest?</string>
-    <string name="toast_issued">This book is issued and cannot be reserved.</string>
-    <string name="notification_channel_name">Book reservations</string>
-    <string name="notification_title">BookNest</string>
-    <string name="notification_reserved">%1$s reserved. Collect it within 2 days.</string>
-    <string name="share_text">%1$s by %2$s – available at the college library</string>
-    <string name="search_url">https://www.google.com/search?tbm=bks&amp;q=</string>
+    <string name="dialog_about_message">BookNest - College Library Book Explorer\nCDE-315 Mobile Application Development\n\nMade by: YOUR NAME HERE</string>
+    <string name="dialog_exit_title">Exit BookNest</string>
+    <string name="dialog_exit_message">Do you really want to exit the app?</string>
 
-    <!-- Category names. Must match the book_categories values exactly -->
+    <!-- Book data: the arrays below must keep the same order (index 0 = first book, etc.) -->
     <string-array name="category_names">
-        <item>Computer Science</item>
-        <item>Literature</item>
-        <item>Islamic Studies</item>
-        <item>General Knowledge</item>
+        <item>@string/cat_computer_science</item>
+        <item>@string/cat_literature</item>
+        <item>@string/cat_islamic_studies</item>
+        <item>@string/cat_general_knowledge</item>
     </string-array>
 
-    <!-- Book data: item N in every array below belongs to book N -->
     <string-array name="book_titles">
         <item>Head First Java</item>
         <item>Clean Code</item>
@@ -79,6 +101,7 @@
         <item>A Brief History of Time</item>
         <item>Sapiens</item>
     </string-array>
+
     <string-array name="book_authors">
         <item>Kathy Sierra and Bert Bates</item>
         <item>Robert C. Martin</item>
@@ -91,76 +114,83 @@
         <item>Stephen Hawking</item>
         <item>Yuval Noah Harari</item>
     </string-array>
+
     <string-array name="book_categories">
-        <item>Computer Science</item>
-        <item>Computer Science</item>
-        <item>Computer Science</item>
-        <item>Literature</item>
-        <item>Literature</item>
-        <item>Literature</item>
-        <item>Islamic Studies</item>
-        <item>Islamic Studies</item>
-        <item>General Knowledge</item>
-        <item>General Knowledge</item>
+        <item>@string/cat_computer_science</item>
+        <item>@string/cat_computer_science</item>
+        <item>@string/cat_computer_science</item>
+        <item>@string/cat_literature</item>
+        <item>@string/cat_literature</item>
+        <item>@string/cat_literature</item>
+        <item>@string/cat_islamic_studies</item>
+        <item>@string/cat_islamic_studies</item>
+        <item>@string/cat_general_knowledge</item>
+        <item>@string/cat_general_knowledge</item>
     </string-array>
+
     <string-array name="book_editions">
         <item>2nd Edition, 2005</item>
         <item>1st Edition, 2008</item>
         <item>3rd Edition, 2009</item>
-        <item>Classic Edition, 1813</item>
-        <item>Anniversary Edition, 1958</item>
-        <item>Classic Edition, 1952</item>
-        <item>Revised Edition, 1996</item>
-        <item>English Edition, 2003</item>
-        <item>Updated Edition, 1988</item>
-        <item>First English Edition, 2014</item>
+        <item>Penguin Classics, 2002</item>
+        <item>Anchor Books Edition, 1994</item>
+        <item>Scribner Edition, 1995</item>
+        <item>Darussalam Edition, 2002</item>
+        <item>Darussalam Edition, 2003</item>
+        <item>10th Anniversary Edition, 1998</item>
+        <item>1st Edition, 2015</item>
     </string-array>
+
     <string-array name="book_isbns">
-        <item>978-1-00000-001-1</item>
-        <item>978-1-00000-002-2</item>
-        <item>978-1-00000-003-3</item>
-        <item>978-1-00000-004-4</item>
-        <item>978-1-00000-005-5</item>
-        <item>978-1-00000-006-6</item>
-        <item>978-1-00000-007-7</item>
-        <item>978-1-00000-008-8</item>
-        <item>978-1-00000-009-9</item>
-        <item>978-1-00000-010-0</item>
+        <item>978-0596009205</item>
+        <item>978-0132350884</item>
+        <item>978-0262033848</item>
+        <item>978-0141439518</item>
+        <item>978-0385474542</item>
+        <item>978-0684801223</item>
+        <item>978-9960899558</item>
+        <item>978-9960850719</item>
+        <item>978-0553380163</item>
+        <item>978-0062316097</item>
     </string-array>
+
     <string-array name="book_shelves">
-        <item>CS-01</item>
-        <item>CS-02</item>
-        <item>CS-03</item>
-        <item>LIT-01</item>
-        <item>LIT-02</item>
-        <item>LIT-03</item>
-        <item>ISL-01</item>
-        <item>ISL-02</item>
-        <item>GK-01</item>
-        <item>GK-02</item>
+        <item>CS-1</item>
+        <item>CS-2</item>
+        <item>CS-3</item>
+        <item>LIT-1</item>
+        <item>LIT-2</item>
+        <item>LIT-3</item>
+        <item>ISL-1</item>
+        <item>ISL-2</item>
+        <item>GK-1</item>
+        <item>GK-2</item>
     </string-array>
+
     <string-array name="book_status">
-        <item>Available</item>
-        <item>Issued</item>
-        <item>Available</item>
-        <item>Available</item>
-        <item>Issued</item>
-        <item>Available</item>
-        <item>Available</item>
-        <item>Issued</item>
-        <item>Available</item>
-        <item>Available</item>
+        <item>@string/status_available</item>
+        <item>@string/status_issued</item>
+        <item>@string/status_available</item>
+        <item>@string/status_available</item>
+        <item>@string/status_issued</item>
+        <item>@string/status_available</item>
+        <item>@string/status_available</item>
+        <item>@string/status_issued</item>
+        <item>@string/status_available</item>
+        <item>@string/status_issued</item>
     </string-array>
+
     <string-array name="book_summaries">
-        <item>A friendly, picture-rich introduction to programming in Java.</item>
-        <item>Practical advice on writing readable and maintainable code.</item>
-        <item>A detailed reference on algorithms and how to analyse them.</item>
-        <item>A classic story of manners, family and love in rural England.</item>
-        <item>A story of a proud village and the arrival of colonial change.</item>
-        <item>A short tale of an old fisherman\'s struggle with a great fish.</item>
-        <item>A detailed biography of the Prophet Muhammad, peace be upon him.</item>
-        <item>Accounts of the prophets and the lessons they teach.</item>
-        <item>An accessible tour of black holes, time and the universe.</item>
-        <item>A sweeping history of how humans came to shape the world.</item>
+        <item>A friendly, picture-filled introduction to Java that teaches objects, classes and core programming ideas step by step.</item>
+        <item>A guide to writing readable, simple and maintainable code, with practical rules for naming, functions and comments.</item>
+        <item>A complete reference on algorithms and data structures, from sorting and graphs to dynamic programming, with proofs and exercises.</item>
+        <item>The story of Elizabeth Bennet and Mr. Darcy, a witty look at love, family and class in early nineteenth-century England.</item>
+        <item>A village leader in Nigeria faces the collapse of his world as colonial rule and new beliefs arrive.</item>
+        <item>An old fisherman spends three days alone at sea fighting a giant marlin, a quiet story about courage and endurance.</item>
+        <item>A well-known biography of Prophet Muhammad (peace be upon him), covering his life from birth to the final days.</item>
+        <item>The lives of the prophets from Adam to Isa (peace be upon them), told with lessons from each story.</item>
+        <item>A clear explanation of black holes, the Big Bang and the nature of time for readers without a physics background.</item>
+        <item>A short history of humankind, from early hunter-gatherers to the modern age of science and technology.</item>
     </string-array>
+
 </resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Cover image of each book, in the same order as book_titles -->
+    <array name="book_covers">
+        <item>@drawable/cover_1</item>
+        <item>@drawable/cover_2</item>
+        <item>@drawable/cover_3</item>
+        <item>@drawable/cover_4</item>
+        <item>@drawable/cover_5</item>
+        <item>@drawable/cover_6</item>
+        <item>@drawable/cover_7</item>
+        <item>@drawable/cover_8</item>
+        <item>@drawable/cover_9</item>
+        <item>@drawable/cover_10</item>
+    </array>
+
+</resources>
