@@ -62,7 +62,7 @@
     <string name="info_timings_heading">Library timings</string>
     <string name="info_timings">Monday to Friday: 8:30 AM to 4:30 PM\nSaturday: 9:00 AM to 1:00 PM\nSunday: Closed</string>
     <string name="info_rules_heading">Library rules</string>
-    <string name="library_rules">1. Maximum 2 books per student at a time.\n2. A book can be kept for 14 days.\n3. Fine: Rs. 10 per day after the due date.\n4. A reserved book must be collected within 2 days.\n5. Please keep silence inside the library.</string>
+    <string name="library_rules">1. Maximum 2 books per student at a time.\n2. A book can be kept for 14 days.\n3. Fine: Rs. 500 per day after the due date.\n4. A reserved book must be collected within 2 days.\n5. Please keep silence inside the library.</string>
     <string name="info_librarian_heading">Librarian</string>
     <string name="librarian_name">Ms. Ayesha Khan</string>
     <string name="librarian_phone">Phone: %1$s</string>
@@ -77,7 +77,7 @@
     <string name="menu_exit">Exit</string>
     <string name="dialog_rules_title">Library rules</string>
     <string name="dialog_about_title">About BookNest</string>
-    <string name="dialog_about_message">BookNest - College Library Book Explorer\nCDE-315 Mobile Application Development\n\nMade by: YOUR NAME HERE</string>
+    <string name="dialog_about_message">BookNest - College Library Book Explorer\n\nMobile Application Development\n\nMade by: Noor-e-Eman</string>
     <string name="dialog_exit_title">Exit BookNest</string>
     <string name="dialog_exit_message">Do you really want to exit the app?</string>
 

@@ -1,17 +1,22 @@
 package com.example.booknest.activities;
 
+import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewTreeObserver;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.ActionBar;
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.example.booknest.R;
+
 /**
- * Common behaviour shared by all screens that have an action bar.
+ * Common behaviour shared by all screens: the options menu (Library Rules, About, Exit)
+ * and the back arrow. Every other activity extends this class, so the menu is written once.
  */
 public abstract class BaseActivity extends AppCompatActivity {
 
@@ -21,6 +26,12 @@ public abstract class BaseActivity extends AppCompatActivity {
         if (actionBar != null) {
             actionBar.setDisplayHomeAsUpEnabled(true);
         }
+    }
+
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.main_menu, menu);
+        return true;
     }
 
 
@@ -85,10 +96,36 @@ public abstract class BaseActivity extends AppCompatActivity {
 
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
-        if (item.getItemId() == android.R.id.home) { // the back arrow
+        int id = item.getItemId();
+        if (id == android.R.id.home) { // the back arrow
             finish();
-            return true;
+        } else if (id == R.id.action_library_rules) {
+            showMessageDialog(R.string.dialog_rules_title, getString(R.string.library_rules));
+        } else if (id == R.id.action_about) {
+            showMessageDialog(R.string.dialog_about_title, getString(R.string.dialog_about_message));
+        } else if (id == R.id.action_exit) {
+            showExitDialog();
+        } else {
+            return super.onOptionsItemSelected(item);
         }
-        return super.onOptionsItemSelected(item);
+        return true;
+    }
+
+    private void showMessageDialog(int titleResId, String message) {
+        new AlertDialog.Builder(this)
+                .setTitle(titleResId)
+                .setMessage(message)
+                .setPositiveButton(R.string.btn_close, null)
+                .show();
+    }
+
+    /** Asks for confirmation, then closes every screen of the app. */
+    private void showExitDialog() {
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.dialog_exit_title)
+                .setMessage(R.string.dialog_exit_message)
+                .setPositiveButton(R.string.yes, (dialog, which) -> finishAffinity())
+                .setNegativeButton(R.string.no, null)
+                .show();
     }
 }
