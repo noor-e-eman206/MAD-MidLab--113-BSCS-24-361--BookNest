@@ -44,13 +44,13 @@ An Android app that lets students browse the college library: see which books ar
 |:---:|:---:|
 | <img src="screenshots/libinfo.jpeg" width="220"> | <img src="screenshots/about.jpeg" width="220"> |
 
-<!-- Landscape: add detail_landscape.jpeg and categories_landscape.jpeg to the screenshots folder, then remove this comment line and the closing line below
+
 ### Landscape
 
 | Book details | Categories |
 |:---:|:---:|
 | <img src="screenshots/detail_landscape.jpeg" width="380"> | <img src="screenshots/categories_landscape.jpeg" width="380"> |
--->
+
 
 ## Concepts used
 
